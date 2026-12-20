@@ -1,0 +1,15 @@
+name: Idea / feature request
+description: Something you'd like UnifiedForge to do
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to make, and what's missing?
+    validations:
+      required: true
+  - type: dropdown
+    id: use
+    attributes:
+      label: You mostly make…
+      options: ["Talking characters", "Photos & carousels", "Reels / TikTok / Shorts", "Short films & stories", "Just exploring"]

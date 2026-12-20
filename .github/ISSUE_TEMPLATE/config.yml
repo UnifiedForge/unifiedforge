@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Join the beta
+    url: https://unifiedforge.dev/#join
+    about: Leave your email and your Mac to get an invite.
+  - name: Email us
+    url: mailto:hello@unifiedforge.dev
+    about: Questions that aren't bugs.

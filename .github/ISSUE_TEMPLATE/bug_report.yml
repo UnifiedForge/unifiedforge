@@ -1,0 +1,54 @@
+name: Bug report
+description: Something went wrong in UnifiedForge
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing UnifiedForge! Please don't paste personal photos or private prompts here.
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac chip
+      options: ["M1", "M1 Pro / Max / Ultra", "M2", "M2 Pro / Max / Ultra", "M3", "M3 Pro / Max / Ultra", "M4", "M4 Pro / Max", "M5", "M5 Pro / Max", "Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: ram
+    attributes:
+      label: Memory
+      options: ["8 GB", "16 GB", "18–24 GB", "32–36 GB", "48–64 GB", "96 GB +"]
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "e.g. 15.4 or 26.1"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: UnifiedForge version
+      placeholder: "Shown in Settings → About"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: What were you doing?
+      options: ["Talking character (photos + voice)", "Text to video", "First frame to video", "Photo (H3 Image)", "Fitting room", "Director / editor", "Upscale", "Model download / install", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Steps to reproduce help a lot. Settings used (size, length, speed preset) too.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error text or log
+      description: Paste the error message if there was one.
+      render: text
