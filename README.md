@@ -33,7 +33,7 @@ generated locally on Apple Silicon. No cloud, no credits, no upload.</p>
 | 🤖 **Works with AI agents** | A built-in MCP connector lets Claude and other agents plan, generate and check videos for you. |
 
 <p align="center">
-  <img src="media/photo_1.jpg" width="150"> <img src="media/photo_2.jpg" width="150"> <img src="media/photo_3.jpg" width="150"> <img src="media/photo_4.jpg" width="150"> <img src="media/fitting_photo.jpg" width="150">
+  <img src="media/photo_1.jpg" height="200"> <img src="media/photo_2.jpg" height="200"> <img src="media/photo_3.jpg" height="200"> <img src="media/photo_4.jpg" height="200"> <img src="media/fitting_photo.jpg" height="200">
 </p>
 
 ## Why it's fast
@@ -57,7 +57,7 @@ UnifiedForge runs MiniMax H3 on its own engine written directly for **Metal**, t
 | **24–32 GB** | Everything above + finishing to 736×1312, 2K/4K upscale, face fix, character swap |
 | **64 GB +** (MacBook Pro, Mac Studio) | Everything at full quality, fastest |
 
-Apple Silicon M1–M5 · macOS 15 or newer · ~100 GB free disk for the compact model set.
+Apple Silicon M1–M5 · macOS 15 or newer · up to ~300 GB free disk with all models installed (less if you skip some).
 
 ## Status
 
